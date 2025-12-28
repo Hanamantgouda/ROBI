@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <style>
+    body {
+      background-image: url("bckgrnd.jpg");
+      color: #e0e0e0;
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(10px) brightness(80%);
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .about-section {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      max-width: 600px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .about-section h1 {
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #ffffff;
+    }
+
+    .about-section p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #f0f0f0;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid #ffffff;
+      border-radius: 5px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .back-button:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="about-section">
+      <h1>About ROBI</h1>
+      <p>This ROBI is a web-based speech-to-text application that supports multiple languages. Users can record their speech, see the transcribed text in real-time, and download the transcriptions as TXT files. The application aims to provide an easy-to-use interface with support for various languages, ensuring accessibility for a broader audience.</p>
+      <p>The project utilizes the Web Speech API for speech recognition. Recognises the user speech input and offer an text based transcription, aesthetically pleasing user experience.</p>
+      <a href="index.html" class="back-button">Back</a>
+    </div>
+  </div>
+</body>
+</html>

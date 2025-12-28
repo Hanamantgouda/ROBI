@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features</title>
+  <style>
+    body {
+      background-image: url("bckgrnd.jpg");
+      color: #e0e0e0;
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(10px) brightness(80%);
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .features-section {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      max-width: 600px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1); 
+    }
+
+    .features-section h1 {
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #ffffff; 
+    }
+
+    .features-section p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      color: #f0f0f0; 
+    }
+
+    .features-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+      color: #f0f0f0; 
+    }
+
+    .features-list li {
+      margin: 10px 0;
+      font-size: 1.1em;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 1.2em;
+    }
+
+    .back-button img {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+    }
+    
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 1em;
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid #ffffff;
+      border-radius: 5px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .back-btn:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="features-section">
+      <h1>Features</h1>
+      <p><strong>This platform offers a variety of features to enhance user experience and functionality. Below are some of the key features:</strong></p>
+      <ul class="features-list">
+        <li>Real-time speech-to-text transcription</li>
+        <li>Support for multiple languages</li>
+        <li>Download transcriptions as TXT files</li>
+        <li>User-friendly interface with modern design</li>
+        <br>
+        <h2>New features: </h2>
+        <li>Inter-TEXT modification</li>
+        <li>Continuation of text in different languages</li>
+      </ul>
+      <a href="index.html" class="back-btn">Back</a>
+    </div>
+  </div>
+</body>
+</html>
